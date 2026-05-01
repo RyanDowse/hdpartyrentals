@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hdpartyrentals.com/sitemap.xml
